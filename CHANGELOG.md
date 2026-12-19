@@ -4,6 +4,7 @@ Changes in Yonder Remote, Shayon's fork of upstream. Upstream changes merged in 
 
 ## 2026-12-19
 
+- The README links to Yonder Remote's privacy policy and support page on agilecode.studio, for App Store review and the public TestFlight link (fork only)
 - App version set to 0.2, build 2, for the second GitHub release and its matching TestFlight build (fork only)
 - The macOS session harness (`Tests/Session/run.py`) builds and passes all 30 cases again. `VNCSession.swift` no longer imports UIKit: its background grace period now runs behind a small injected seam the app backs with UIKit. The runner collects its sources the way the app does, so new dependencies can't break it again. A deadline the app sets itself — first frame, a Raw or ZRLE payload, a response read or send — now ends the session in the failed state instead of starting a reconnect, and the harness documents that losing the server mid-session reconnects automatically (fork only)
 - The README is rewritten: a screenshot of a real session on an iPad, a copy-paste Quick Start, feature tables and an author badge. Every harness README under `Tests/` now opens with what it checks and how to run it, and outdated facts are fixed. `docs/TESTING.md` names Xcode 27.3, and the Playback and Pipeline harnesses typecheck for iOS 27.3. The public docs had a plain-English pass, and a finished hand-off note in `Tests/HPLifecycle/` is gone (fork only)

@@ -61,6 +61,10 @@ The clipboard carries classic RFB Latin-1 text only; the app doesn't negotiate e
 
 The Apple-specific high-performance media code in `Yonder/HighPerformance/` is an experiment. It isn't ready for release or supported for general use. Visible playback, audio and video in sync, clean teardown and restoring the Mac's display have not been verified. Don't rely on it for normal connections.
 
+## Privacy and support
+
+Yonder Remote collects no analytics, tracking or crash data. Read the [privacy policy](https://agilecode.studio/apps/yonder-remote/privacy), or visit the [support page](https://agilecode.studio/apps/yonder-remote/support) for help and bug reports.
+
 ## Project structure
 
 | Folder | What's in it |
