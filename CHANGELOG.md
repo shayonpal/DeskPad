@@ -2,6 +2,10 @@
 
 Changes in Yonder Remote, Shayon's fork of upstream. Upstream changes merged in are noted by their upstream commit. This file belongs to the fork only.
 
+## 2026-12-20
+
+- Opened the public TestFlight link and confirmed external testing. Yonder Remote is now installable by anyone at https://testflight.apple.com/join/sQnsEQQ9 (build 0.2 (2), Open to Anyone, no tester cap). (fork only)
+
 ## 2026-12-19
 
 - The README links to Yonder Remote's privacy policy and support page on agilecode.studio, for App Store review and the public TestFlight link (fork only)

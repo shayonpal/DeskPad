@@ -16,6 +16,10 @@ Yonder Remote is a native SwiftUI VNC client for iPhone and iPad. Save your Macs
 > [!NOTE]
 > This is a fork of [nedpark/DeskPad](https://github.com/nedpark/DeskPad). It's free and open source, and today it runs on iPhone and iPad and connects to macOS.
 
+## Install
+
+Join the TestFlight beta to install Yonder Remote on a device running iOS or iPadOS 27.3 or later: https://testflight.apple.com/join/sQnsEQQ9
+
 ## Quick Start
 
 You need Xcode 27.3 or later. The app runs on iOS and iPadOS 27.3 or later.
