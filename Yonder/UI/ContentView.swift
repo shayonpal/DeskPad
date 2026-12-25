@@ -15,6 +15,11 @@ private final class UIKitBackgroundTaskScheduler: SessionBackgroundTaskSchedulin
     }
 }
 
+private enum YonderLinks {
+    static let privacyPolicy = URL(string: "https://agilecode.studio/apps/yonder-remote/privacy")!
+    static let support = URL(string: "https://agilecode.studio/apps/yonder-remote/support")!
+}
+
 struct ContentView: View {
     @AppStorage(YonderConnectionMode.storageKey) private var storedConnectionMode = YonderConnectionMode.standard.rawValue
     @AppStorage("deskpadColorQuality") private var colorQuality = VNCColorQuality.lowLatency
@@ -77,6 +82,18 @@ struct ContentView: View {
                         ScrollSensitivityPicker(selection: $scrollSensitivity)
                     } label: {
                         Label("Display and Scrolling", systemImage: "speedometer")
+                    }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Link(destination: YonderLinks.privacyPolicy) {
+                            Label("Privacy Policy", systemImage: "hand.raised")
+                        }
+                        Link(destination: YonderLinks.support) {
+                            Label("Support", systemImage: "questionmark.circle")
+                        }
+                    } label: {
+                        Label("About and Privacy", systemImage: "info.circle")
                     }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
