@@ -384,6 +384,7 @@
 				MARKETING_VERSION = 0.2;
 				INFOPLIST_KEY_CFBundleDisplayName = Yonder;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Yonder Remote connects to computers on your local network that you choose.";
 				PRODUCT_BUNDLE_IDENTIFIER = com.shayonpal.yonder.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -418,6 +419,7 @@
 				MARKETING_VERSION = 0.2;
 				INFOPLIST_KEY_CFBundleDisplayName = Yonder;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Yonder Remote connects to computers on your local network that you choose.";
 				PRODUCT_BUNDLE_IDENTIFIER = com.shayonpal.yonder;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
