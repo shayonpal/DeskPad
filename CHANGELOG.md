@@ -4,6 +4,7 @@ Changes in Yonder Remote, Shayon's fork of upstream. Upstream changes merged in 
 
 ## 2026-12-25
 
+- App version set to 1.0, build 3, for the first App Store release (fork only)
 - The app now has a local network purpose string: "Yonder Remote connects to computers on your local network that you choose." iOS shows it when the app first connects to a computer on your local network (fork only)
 - The connections screen has a new "About and Privacy" menu with links to the privacy policy and the support page, so the privacy policy is inside the app, which App Review requires (fork only)
 - Added Apple's privacy manifest, `PrivacyInfo.xcprivacy`. It says the app doesn't track anyone and collects no data, and gives the reasons it uses two kinds of system API: saved settings and the time since the device started (fork only)
