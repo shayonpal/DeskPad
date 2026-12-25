@@ -28,6 +28,7 @@ actor AppleHPDatagramTransport {
     private var rejected = [0, 0]
     private var active = true
     private let heartbeat: HighPerformanceSRTPSender
+    private let heartbeatClock = AppleHPHeartbeatClock(start: ProcessInfo.processInfo.systemUptime)
     private let audioFeedback: HighPerformanceSRTCPSender
     private let audioSSRC: UInt32
     private var audioReorder = HighPerformanceRTPReorderBuffer(packetLimit: 32, byteLimit: 65536, forwardLimit: 64)
@@ -114,7 +115,7 @@ actor AppleHPDatagramTransport {
             // Keep the separate video return path open even though all
             // RTCP feedback is muxed on the control/audio port.
             sockets[1].send(Data([0]))
-            let timestamp = UInt32(truncatingIfNeeded: UInt64(ProcessInfo.processInfo.systemUptime * 48_000))
+            let timestamp = heartbeatClock.timestamp(now: ProcessInfo.processInfo.systemUptime)
             let packet = try heartbeat.protect(payload: Data([0, 0x68, 0x34, 0]), payloadType: 101, timestamp: timestamp)
             sockets[0].send(packet)
             if let remoteAudioSSRC {

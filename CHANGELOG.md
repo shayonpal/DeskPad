@@ -2,6 +2,11 @@
 
 Changes in Yonder Remote, Shayon's fork of upstream. Upstream changes merged in are noted by their upstream commit. This file belongs to the fork only.
 
+## 2026-12-25
+
+- Added Apple's privacy manifest, `PrivacyInfo.xcprivacy`. It says the app doesn't track anyone and collects no data, and gives the reasons it uses two kinds of system API: saved settings and the time since the device started (fork only)
+- High Performance mode no longer gives away how long the iPad or iPhone has been on. Its heartbeat used the device's uptime as a timestamp, and anyone on the network path could read it. It now counts from the start of the session, from a random number (fork only)
+
 ## 2026-12-20
 
 - Opened the public TestFlight link and confirmed external testing. Yonder Remote is now installable by anyone at https://testflight.apple.com/join/sQnsEQQ9 (build 0.2 (2), Open to Anyone, no tester cap). (fork only)
